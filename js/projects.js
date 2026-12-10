@@ -311,7 +311,8 @@ const PROJECTS = [
     results: [],
 
     tools: [
-      "[WRITE: tools, machines and materials you used on the prototype]"
+      "3D Printers",
+       "Fusion 360 CAD"
     ],
     toolsNote: "",
 
