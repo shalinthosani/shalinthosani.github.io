@@ -41,7 +41,7 @@ const SITE = {
 
   // Your short intro for the top of the home page (list of paragraphs).
   intro: [
-    "[WRITE: your short intro — who you are and what you like to build]"
+    "Hi! I'm Shalin, a high school junior who enjoys building just about anything. I specialize in robots and am currently building combat robots."
   ],
 
   // Skills section. Each group has a heading and a list of items.
@@ -121,12 +121,12 @@ const PROJECTS = [
     overview: [],
 
     role: [
-      "This was a team project, I was a captain of the team and my formal title was the manufacturing specialist — I worked on machine parts and outsource parts for the robot as well as working on pit repairs.",
+      "This was a team project; I was a captain of the team and my formal title was the manufacturing specialist — I worked on machine parts and outsource parts for the robot as well as working on pit repairs.",
       "I specifically worked with engineering and fabricating robot components using Fusion 360 CAD and CAM software, CNC mills, 3D printers, and laser cutters, as well as spot welding of cells to create battery packs."
     ],
 
     problem: [
-      "[WRITE: the problem — what did Biohazard need to do, and what limits (15 lb weight class, rules, budget, time) shaped the design?]"
+      "Biohazard had to be under the strict 15lb weight limit, while having a good balance of durability, drive power, and weapon power. Additionally, it was the first year of the team, so budgeting was crucial."
     ],
 
     extraSections: [],
@@ -156,39 +156,39 @@ const PROJECTS = [
       {
         src: "images/biohazard/biohazard-glamor-shot.jpg",
         alt: "Biohazard, a black and green combat robot with a wide rectangular spinning bar at the front, sitting on a scratched arena floor.",
-        caption: "[WRITE: caption]",
+        caption: "Biohazard in a test box",
         credit: "Liam Cowan"
       },
       {
         src: "images/biohazard/biohazard-fight-sparks.jpg",
         alt: "Biohazard striking an opponent robot in the arena, throwing a shower of sparks, with event staff watching behind the arena wall.",
-        caption: "[WRITE: caption]",
+        caption: "Biohazard's weapon colliding with an opponents weapon",
         credit: "Liam Cowan"
       },
       {
         src: "images/biohazard/biohazard-pit-repair.jpg",
         alt: "Close-up of hands using a rotary tool with a cutting disc on a robot part, sending sparks across the frame, during pit repairs.",
-        caption: "[WRITE: caption]",
+        caption: "Grinding the head of a stripped screw for removal",
         credit: ""
       },
       {
         src: "images/biohazard/biohazard-wheel-casting.jpg",
         alt: "Hands using a syringe to fill black 3D-printed wheel hubs with green casting material.",
-        caption: "[WRITE: caption]",
+        caption: "Pouring polyurethane rubber to cast Biohazard's wheels",
         credit: ""
       },
       {
         src: "images/biohazard/biohazard-post-match-damage.jpg",
         alt: "Top-down view of Biohazard after a match, showing worn green armor, the carbon fiber top panel, and the front forks.",
-        caption: "[WRITE: caption]",
+        caption: "Biohazard post-match damage photo",
         credit: ""
       }
     ],
 
     videos: [
-      { youtubeId: "9lLw-k0HGz0", title: "[WRITE: video label]", vertical: true },
-      { youtubeId: "yU0q-fPtp-8", title: "[WRITE: video label]", vertical: false },
-      { youtubeId: "Q758rCtoVCs", title: "[WRITE: video label]", vertical: false }
+      { youtubeId: "9lLw-k0HGz0", title: "Biohazard destroying an opponent", vertical: true },
+      { youtubeId: "yU0q-fPtp-8", title: "A prelims fight video", vertical: false },
+      { youtubeId: "Q758rCtoVCs", title: "Biohazard quickly winning by KO", vertical: false }
     ]
   },
 
@@ -206,17 +206,17 @@ const PROJECTS = [
     overview: [],
 
     role: [
-      "This project is a partner effort between me and my teammate, however I was directly responsible for the design and fabrication of the robot itself. I designed and built a 3lb combat robot for the BOTSIQ competition, to compete in 2027. I specifically designed it in Fusion 360, and 3D printed, soldered, and laser cut the components as needed for fabrication."
+      "This project is a partner effort between my teammate and me; however, I was directly responsible for the design and fabrication of the robot itself. I designed and built a 3lb combat robot for the BOTSIQ competition, to compete in 2027. I specifically designed it in Fusion 360, and 3D printed, soldered, and laser cut the components as needed for fabrication."
     ],
 
     problem: [
-      "[WRITE: the problem — what did Luke! need to do or beat, and what limits (3 lb weight class, rules, budget, time) shaped the design?]"
+      "Luke! needed to be as durable as possible while adhering to the 3lb weight limit. Additionally, it had to be able to supply enough drive power to corral opponents without giving up too much weapon power."
     ],
 
     extraSections: [],
 
     built: [
-      "Luke! is a two wheel drive, ar500 forked, undercutter with a titanium front wedge, and is intended to corral opponents into the arena walls, and use its ar500 steel weapon blade to grind into the lower set parts of its opponents, such as the wheels. The frame of Luke is 3D printed thermoplastic polyurethane, allowing it to take hits and spring back into place without shattering. The frame also has hardened steel hex standoffs running through it to increase rigidity, and hold on the top and bottom carbon fiber panels. The weapon is belt driven by an HTD5M belt running from a 12T pulley to a flat, allowing it to slip under high load to protect the 2812-1300kV weapon motor all powered by a 4S 1100mAh LiPO battery. Luke! is 2 wheel drive powered by 2 650kV 5:1 reduction gearmotors for maximal torque."
+      "Luke! is a two wheel drive, ar500 forked, undercutter with a titanium front wedge, and is intended to corral opponents into the arena walls and use its ar500 steel weapon blade to grind into the lower set parts of its opponents, such as the wheels. The frame of Luke is 3D printed thermoplastic polyurethane, allowing it to take hits and spring back into place without shattering. The frame also has hardened steel hex standoffs running through it to increase rigidity, and hold on the top and bottom carbon fiber panels. The weapon is belt driven by an HTD5M belt running from a 12T pulley to a flat, allowing it to slip under high load to protect the 2812-1300kV weapon motor all powered by a 4S 1100mAh LiPO battery. Luke! is 2 wheel drive powered by 2 650kV 5:1 reduction gearmotors for maximal torque."
     ],
 
     // No results yet; the status above ("Awaiting competition") shows instead.
@@ -237,37 +237,37 @@ const PROJECTS = [
       {
         src: "images/luke/luke-internals.jpg",
         alt: "Luke! from above with the lid off, showing the green 3D-printed frame, two drive motors, wiring, the battery, and the steel weapon blade on its hub.",
-        caption: "[WRITE: caption]",
+        caption: "The internals of Luke!",
         credit: ""
       },
       {
         src: "images/luke/luke-top-weapon.jpg",
         alt: "Top view of Luke! on a workbench: green 3D-printed frame with two wheels, two pairs of steel forks, and a curved steel weapon blade.",
-        caption: "[WRITE: caption]",
+        caption: "The underbelly of luke, showing the weapon's path",
         credit: ""
       },
       {
         src: "images/luke/luke-weapon-blade.jpg",
         alt: "The curved steel weapon blade on its own, with a scalloped center hole, lying on a wooden bench.",
-        caption: "[WRITE: caption]",
+        caption: "The weapon blade",
         credit: ""
       },
       {
         src: "images/luke/luke-weapon-hub-parts.jpg",
         alt: "Weapon hub parts laid out on a bench: a black mounting plate, two bearings, spacers, a shaft, a nut, and an aluminum hub.",
-        caption: "[WRITE: caption]",
+        caption: "The elements of the weapon stack",
         credit: ""
       },
       {
         src: "images/luke/luke-side-view.jpg",
         alt: "Side view of Luke! on the edge of a workbench, showing the green frame, a wheel, and the steel forks at the front.",
-        caption: "[WRITE: caption]",
+        caption: "A side view of the forks",
         credit: ""
       }
     ],
 
     videos: [
-      { youtubeId: "0xIWu420Ckk", title: "[WRITE: video label]", vertical: true }
+      { youtubeId: "0xIWu420Ckk", title: "Luke! systems testing", vertical: true }
     ]
   },
 
@@ -326,37 +326,37 @@ const PROJECTS = [
       {
         src: "images/manta-filter/manta-filter-in-stream.jpg",
         alt: "The gray 3D-printed Manta Filter prototype set between mossy rocks in a stream, with water pouring out through its slotted front.",
-        caption: "[WRITE: caption]",
+        caption: "A scale testing apparatus",
         credit: ""
       },
       {
         src: "images/manta-filter/manta-filter-closeup.jpg",
         alt: "Close-up of the filter's slotted front cartridge, held on with bolts, with water flowing out underneath.",
-        caption: "[WRITE: caption]",
+        caption: "Filter close-up",
         credit: ""
       },
       {
         src: "images/manta-filter/manta-filter-wide.jpg",
         alt: "Wide view of the prototype set into a wall of stacked stones in a shallow stream.",
-        caption: "[WRITE: caption]",
+        caption: "The testing environment",
         credit: ""
       },
       {
         src: "images/manta-filter/manta-filter-adjusting.jpg",
         alt: "A hand using a small screwdriver on the filter's bolted front cartridge, mounted on a gray model bulkhead indoors.",
-        caption: "[WRITE: caption]",
+        caption: "Disassembling after testing",
         credit: ""
       },
       {
         src: "images/manta-filter/manta-filter-cartridge-removed.jpg",
         alt: "The filter cartridge removed from its housing after testing, with leaves and debris caught in its slots.",
-        caption: "[WRITE: caption]",
+        caption: "Post-testing analysis",
         credit: ""
       }
     ],
 
     videos: [
-      { youtubeId: "6-3b8tmcYcE", title: "[WRITE: video label]", vertical: false }
+      { youtubeId: "6-3b8tmcYcE", title: "Submission video", vertical: false }
     ]
   }
 
