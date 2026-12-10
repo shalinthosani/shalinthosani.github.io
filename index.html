@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<!--
+  index.html — the home page.
+  The text on this page (name, intro, project cards, skills) is filled in
+  by js/render.js from js/projects.js. Edit projects.js, not this file.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shalin Thosani — Engineering Portfolio</title>
+  <meta name="description" content="Robotics and fabrication portfolio of Shalin Thosani.">
+  <link rel="icon" href="data:,">  <!-- no favicon file: avoids an extra request -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- defer: scripts run after the page is parsed, in this order -->
+  <script src="js/projects.js" defer></script>
+  <script src="js/render.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Name, grade and school -->
+  <header class="site-header">
+    <div class="wrap">
+      <h1 class="site-name" data-site-name>Shalin Thosani</h1>
+      <p class="site-sub" data-site-sub></p>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <!-- Your intro paragraph(s) -->
+    <section id="intro" class="intro" aria-label="Introduction"></section>
+
+    <!-- One card per project -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <ul id="project-list" class="cards"></ul>
+    </section>
+
+    <!-- Tools and languages -->
+    <section id="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills</h2>
+      <div id="skill-groups" class="skill-groups"></div>
+    </section>
+
+    <noscript><p>This site needs JavaScript turned on to show its projects.</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">© <span data-year>2026</span> <span data-site-name>Shalin Thosani</span></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,179 @@
+/* =====================================================================
+   style.css — the look of the whole site.
+   ---------------------------------------------------------------------
+   To change colors site-wide, edit the variables in :root below.
+   All text/background pairs meet WCAG AA contrast (most meet AAA).
+   No web fonts are loaded (system fonts are instant), and there are no
+   animations.
+   ===================================================================== */
+
+/* ---------- Colors and sizes ---------- */
+:root {
+  --bg: #fbfbfa;          /* page background */
+  --surface: #ffffff;     /* cards, header */
+  --text: #1b1b1b;        /* main text      (17:1 on --bg) */
+  --muted: #545454;       /* secondary text (7.3:1 on --bg) */
+  --accent: #1d5c34;      /* links, headings accents (7.9:1 on white) */
+  --line: #e1e1dd;        /* borders */
+  --tag-bg: #eef2ee;      /* skill/tool tags */
+  --mark-bg: #fff3a3;     /* [WRITE: ...] placeholder highlight */
+  --mark-text: #4a3b00;
+  --radius: 8px;
+  --max: 980px;           /* max page width */
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.0625rem;   /* 17px */
+  line-height: 1.6;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: var(--accent); text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+
+/* Clear keyboard focus outline on every interactive element */
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+h1, h2, h3 { line-height: 1.25; margin: 0 0 0.5rem; }
+h2 { font-size: 1.35rem; }
+h3 { font-size: 1.1rem; }
+p { margin: 0 0 1rem; max-width: 70ch; }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
+
+/* Hidden until focused with Tab: lets keyboard users skip the header */
+.skip-link { position: absolute; left: -9999px; top: 0; background: var(--surface); padding: 0.5rem 1rem; z-index: 10; }
+.skip-link:focus { left: 1rem; top: 1rem; }
+
+/* [WRITE: ...] placeholders — impossible to miss */
+mark.placeholder {
+  background: var(--mark-bg);
+  color: var(--mark-text);
+  outline: 1px dashed #b39500;
+  padding: 0 0.2em;
+  border-radius: 3px;
+}
+
+/* ---------- Header and footer ---------- */
+.site-header { background: var(--surface); border-bottom: 1px solid var(--line); padding: 2rem 0 1.25rem; }
+.site-header.compact { padding: 1rem 0; }
+.site-header.compact .wrap { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 1.5rem; }
+
+.site-name { font-size: 2rem; font-weight: 700; color: var(--text); margin: 0; }
+.compact .site-name { font-size: 1.15rem; text-decoration: none; }
+.site-sub { color: var(--muted); margin: 0.25rem 0 0.75rem; font-size: 1.1rem; }
+
+.site-nav { display: flex; gap: 1.25rem; }
+.site-nav a { font-weight: 600; }
+
+.site-footer { border-top: 1px solid var(--line); margin-top: 3rem; padding: 1.5rem 0; color: var(--muted); font-size: 0.9rem; }
+
+main section { margin-top: 2.5rem; }
+
+/* ---------- Home: intro ---------- */
+.intro { font-size: 1.15rem; margin-top: 2rem; }
+
+/* ---------- Home: project cards ---------- */
+.cards {
+  list-style: none; padding: 0; margin: 1rem 0 0;
+  display: grid; gap: 1.25rem;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+}
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.card-link { display: flex; flex-direction: column; height: 100%; color: inherit; text-decoration: none; }
+.card:hover, .card:focus-within { border-color: var(--accent); }
+.card-link:hover h3 { text-decoration: underline; }
+.card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--line); }
+.card-body { padding: 1rem 1.1rem 1.2rem; display: flex; flex-direction: column; flex: 1; }
+.card-body h3 { color: var(--accent); font-size: 1.25rem; margin-bottom: 0.2rem; }
+.card .summary { margin: 0.25rem 0 0.75rem; }
+.card .more { margin-top: auto; font-weight: 600; color: var(--accent); }
+
+.meta { color: var(--muted); font-size: 0.95rem; margin: 0; }
+
+/* ---------- Tags (skills and tools) ---------- */
+.tags { list-style: none; padding: 0; margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.tags li { background: var(--tag-bg); border: 1px solid #d6ded6; border-radius: 999px; padding: 0.2rem 0.75rem; font-size: 0.95rem; }
+
+.skill-groups { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 1rem; }
+.skill-group h3 { font-size: 1rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+
+/* ---------- Project page ---------- */
+.project-head { margin-top: 2rem; }
+.project-head h1 { font-size: 2.25rem; margin-bottom: 0.25rem; }
+.project-head .meta { font-size: 1.05rem; }
+
+figure { margin: 0; }
+figcaption { color: var(--muted); font-size: 0.95rem; margin-top: 0.4rem; }
+figcaption .credit { display: block; font-size: 0.85rem; }
+
+/* Lead photo: shown whole (not cropped), capped in height */
+.hero { margin-top: 1.5rem; }
+.hero img { width: 100%; max-height: 75vh; object-fit: contain; background: #ececea; border-radius: var(--radius); }
+
+.block { border-top: 1px solid var(--line); padding-top: 1.5rem; margin-top: 2rem; }
+.block h2 { color: var(--accent); }
+
+.results { padding-left: 1.25rem; margin: 0; }
+.results li { margin-bottom: 0.5rem; max-width: 70ch; }
+
+.note { color: var(--muted); margin-top: 0.75rem; }
+
+/* Small italic note under a section heading (sectionNotes in projects.js) */
+.section-note { color: var(--muted); font-style: italic; font-size: 0.95rem; margin: -0.25rem 0 0.75rem; }
+
+/* Overview paragraph(s) under the lead photo */
+.overview { margin-top: 1.5rem; font-size: 1.1rem; }
+
+/* Photo gallery: tidy thumbnails; click opens the full photo */
+.gallery { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.thumb img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); background: var(--line); }
+.photo-link { display: block; border-radius: var(--radius); }
+
+/* ---------- Videos ---------- */
+.video-grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); align-items: start; }
+.video.is-vertical { max-width: 240px; }
+
+.video-frame { position: relative; aspect-ratio: 16 / 9; background: #111; border-radius: var(--radius); overflow: hidden; }
+.video-frame.vertical { aspect-ratio: 9 / 16; }
+.video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+.video-play { all: unset; cursor: pointer; position: absolute; inset: 0; display: block; }
+.video-play img { width: 100%; height: 100%; object-fit: cover; opacity: 0.9; }
+.video-play:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+/* Play button drawn with CSS (no image file needed) */
+.play-icon {
+  position: absolute; top: 50%; left: 50%; width: 68px; height: 48px; margin: -24px 0 0 -34px;
+  background: rgba(0, 0, 0, 0.75); border-radius: 12px;
+}
+.play-icon::after {
+  content: ""; position: absolute; top: 50%; left: 50%; margin: -10px 0 0 -6px;
+  border-style: solid; border-width: 10px 0 10px 17px; border-color: transparent transparent transparent #fff;
+}
+.video-play:hover .play-icon, .video-play:focus-visible .play-icon { background: #c00; }
+.yt-link { font-size: 0.85rem; white-space: nowrap; }
+
+/* ---------- Previous / next ---------- */
+.pager { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 1.25rem; font-weight: 600; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 600px) {
+  body { font-size: 1rem; }
+  .site-name { font-size: 1.6rem; }
+  .project-head h1 { font-size: 1.75rem; }
+  .video.is-vertical { max-width: 100%; }
+  .video-frame.vertical { max-width: 300px; margin: 0 auto; }
+}
+
+/* Respect readers who ask their system for reduced motion (no motion used anyway) */
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
